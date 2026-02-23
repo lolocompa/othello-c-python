@@ -1,0 +1,7 @@
+Ana,B
+Pedro,N
+N
+C4
+E3
+
+A2
